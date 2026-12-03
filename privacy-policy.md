@@ -33,4 +33,4 @@ If this policy changes, the updated version will be published at the same locati
 
 ## Contact
 
-Questions about this extension: <YOUR CONTACT EMAIL>
+Questions about this extension: nzhulikov@gmail.com
